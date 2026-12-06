@@ -1,0 +1,16 @@
+{
+  "name": "neurocade-six-games",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Standalone GitHub repository for all six NEUROCADE educational arcade games",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "build": "tsc --outDir dist --module NodeNext --moduleResolution NodeNext --target ES2022 --noEmit false",
+    "test": "tsx tests/games.test.mjs"
+  },
+  "devDependencies": {
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  }
+}
